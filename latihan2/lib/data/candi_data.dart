@@ -1,5 +1,4 @@
 import 'package:latihan2/models/candi.dart';
-import 'package:latihan2/models/candi.dart';
 
 var candiList = [
   Candi(
