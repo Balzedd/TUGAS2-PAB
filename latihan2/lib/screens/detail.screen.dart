@@ -1,6 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'package:wisata_candi/models/candi.dart';
+import 'package:latihan2/models/candi.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 
 class DetailScreen extends StatelessWidget {
