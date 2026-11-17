@@ -1,7 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:latihan2/SignInScreen/SIgnInScreen.dart';
-import 'package:latihan2/data/candi_data.dart';
-import 'package:latihan2/screens/detail.screen.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:latihan2/screens/profil.screen.dart';
 
 void main() {

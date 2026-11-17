@@ -1,11 +1,10 @@
 
 
-import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 class SignInScreen extends StatefulWidget{
-   SignInScreen({super.key});
+   const SignInScreen({super.key});
 
    @override
     State<SignInScreen> createState()=>_SignInScreenState();
@@ -19,9 +18,9 @@ class SignInScreen extends StatefulWidget{
     final TextEditingController _usernameController =TextEditingController();
     final TextEditingController _passwordController =TextEditingController();
 
-    String _error ='';
-    bool _isSignedIn=false;
-    bool _obscurePassword=true;
+    final String _error ='';
+    final bool _isSignedIn=false;
+    final bool _obscurePassword=true;
 
       @override
   Widget build(BuildContext context) {

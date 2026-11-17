@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:latihan2/widgets/profile_info_item.dart';
 
 class ProfileScreen extends StatefulWidget {
