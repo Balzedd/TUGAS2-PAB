@@ -1,7 +1,8 @@
 
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:latihan2/data/candi_data.dart';
 import 'package:latihan2/models/candi.dart';
+import 'package:latihan2/widgets/item_card.dart';
 
 class HomeScreen extends StatefulWidget{
   const HomeScreen({super.key});
@@ -25,7 +26,7 @@ class _HomeScreenState extends State<HomeScreen>{
         itemCount: candiList.length,
         itemBuilder: (context, index) {
           Candi candi = candiList[index];
-          return null;
+          return ItemCard(candi: candi);
         },
       ),
       //TODO: 3. Buat ItemCard sebagai return value dari GridView.Builder
