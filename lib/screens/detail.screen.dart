@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:latihan2/models/candi.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 
@@ -28,10 +28,7 @@ class DetailScreen extends StatelessWidget {
                   ),
                 ),
                 Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 16,
-                    vertical: 32,
-                  ),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 32),
                   child: Container(
                     decoration: BoxDecoration(
                       color: Colors.deepPurple[100]?.withValues(alpha: 0.8),
@@ -41,7 +38,9 @@ class DetailScreen extends StatelessWidget {
                       onPressed: () {
                         Navigator.pop(context);
                       },
-                      icon: const Icon(Icons.arrow_back),
+                      icon: const Icon(
+                        Icons.arrow_back,
+                      ),
                     ),
                   ),
                 ),
@@ -66,7 +65,7 @@ class DetailScreen extends StatelessWidget {
                       IconButton(
                         onPressed: () {},
                         icon: const Icon(Icons.favorite_border),
-                      ),
+                      )
                     ],
                   ),
                   const SizedBox(height: 16),
@@ -117,10 +116,16 @@ class DetailScreen extends StatelessWidget {
                   const SizedBox(height: 16),
                   const Text(
                     'Deskripsi',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                   const SizedBox(height: 8),
-                  Text(candi.description, style: const TextStyle(fontSize: 15)),
+                  Text(
+                    candi.description,
+                    style: const TextStyle(fontSize: 15),
+                  ),
                 ],
               ),
             ),
@@ -133,7 +138,10 @@ class DetailScreen extends StatelessWidget {
                   const SizedBox(height: 10),
                   const Text(
                     'Galeri',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                   const SizedBox(height: 4),
                   const SizedBox(height: 10),
@@ -179,7 +187,10 @@ class DetailScreen extends StatelessWidget {
                   ),
                   const Text(
                     'Tap untuk memperbesar',
-                    style: TextStyle(fontSize: 12, color: Colors.black54),
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: Colors.black54,
+                    ),
                   ),
                 ],
               ),
