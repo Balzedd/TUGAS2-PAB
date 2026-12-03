@@ -1,5 +1,4 @@
-import 'package:material_ui/material_ui.dart';
-import '../models/candi.dart';
+import 'package:flutter/material.dart';import '../models/candi.dart';
 import '../screens/detail.screen.dart';
 
 class ItemCard extends StatelessWidget {

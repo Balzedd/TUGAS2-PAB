@@ -1,5 +1,5 @@
+import 'package:flutter/material.dart';
 import 'package:encrypt/encrypt.dart' as encrypt;
-import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:latihan2/widgets/edit_fullname_dialog.dart';
 
