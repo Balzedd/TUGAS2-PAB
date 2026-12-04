@@ -35,7 +35,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
     _loadImage();
   }
 
-  // Mengambil gambar dari SharedPreferences
   Future<void> _loadImage() async {
     final prefs = await SharedPreferences.getInstance();
 
@@ -46,7 +45,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
     });
   }
 
-  // Menampilkan pilihan sumber gambar
   void _showPicker() {
     showModalBottomSheet(
       context: context,
@@ -79,7 +77,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
-  // Mengambil gambar dari kamera atau galeri
   Future<void> _getImage(ImageSource source) async {
     try {
       final pickedFile = await picker.pickImage(
